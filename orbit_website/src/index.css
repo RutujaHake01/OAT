@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Base - White Background, Dark Gray Text */
+    --background: 0 0% 100%;       /* #FFFFFF */
+    --foreground: 0 0% 20%;        /* #333333 - Dark Gray */
+
+    /* Cards - White Surface */
+    --card: 0 0% 100%;            /* #FFFFFF */
+    --card-foreground: 0 0% 20%;  /* #333333 */
+
+    /* Popovers */
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 20%;
+
+    /* Primary - Primary Blue #6485C1 */
+    --primary: 219 43% 57%;
+    --primary-foreground: 0 0% 100%; /* White text on primary */
+
+    /* Secondary - Deep Navy #003366 (Used for emphasis/headers) */
+    --secondary: 210 100% 20%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Muted - Light Gray #F5F5F5 */
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 40%;
+
+    /* Accent - Secondary Aqua #7EDACB (For highlights) */
+    --accent: 170 53% 68%;
+    --accent-foreground: 210 100% 20%;
+
+    /* Destructive - Accent Red #FF0000 */
+    --destructive: 0 100% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders & Inputs - Light Gray #E0E0E0 */
+    --border: 0 0% 88%;
+    --input: 0 0% 88%;
+    --ring: 219 43% 57%; /* Matches Primary */
+    
+    --radius: 0.5rem;
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 0 0% 20%;
+    --sidebar-primary: 219 43% 57%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 96%;
+    --sidebar-accent-foreground: 219 43% 57%;
+    --sidebar-border: 0 0% 88%;
+    --sidebar-ring: 219 43% 57%;
+  }
+
+  .dark {
+    /* Dark mode adapted to Deep Navy base */
+    --background: 210 100% 15%; /* Darker Navy */
+    --foreground: 0 0% 98%;
+
+    --card: 210 100% 20%;       /* Deep Navy */
+    --card-foreground: 0 0% 98%;
+
+    --popover: 210 100% 20%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 219 43% 65%;     /* Lighter Blue */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 100% 30%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 210 100% 25%;
+    --muted-foreground: 219 20% 70%;
+
+    --accent: 170 53% 68%;
+    --accent-foreground: 210 100% 20%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 210 100% 25%;
+    --input: 210 100% 25%;
+    --ring: 219 43% 65%;
+
+    --sidebar-background: 210 100% 20%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 219 43% 65%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 100% 25%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 210 100% 25%;
+    --sidebar-ring: 219 43% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
